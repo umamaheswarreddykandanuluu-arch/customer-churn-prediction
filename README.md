@@ -29,7 +29,7 @@ streamlit run app.py
 ```
 
 ## Live demo
-Not deployed yet. After deployment, replace this line with your real Streamlit Community Cloud URL: `https://YOUR-APP-NAME.streamlit.app`.
+**[Try the live app](https://uma-customer-churn.streamlit.app/)** - https://uma-customer-churn.streamlit.app/
 
 ## UK career relevance
 Relevant to customer analytics, telecom analytics, fintech retention, CRM analytics and junior data/AI roles. Discuss the business trade-off between catching likely churners and the cost of unnecessary retention offers.
