@@ -1,0 +1,15 @@
+{
+  "test_rows": 1409,
+  "roc_auc": 0.8367,
+  "precision_at_0_5": 0.6528,
+  "recall_at_0_5": 0.5027,
+  "f1_at_0_5": 0.568,
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Contract",
+    "PaymentMethod"
+  ],
+  "note": "Hold-out metrics from this run; results can vary with data and library versions."
+}

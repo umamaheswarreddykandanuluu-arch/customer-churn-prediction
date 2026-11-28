@@ -1,0 +1,4 @@
+data/*.csv
+data/Duk_*
+__pycache__/
+*.pyc
